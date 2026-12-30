@@ -31,3 +31,13 @@ A Simulink model of a low-voltage DC (LVDC) microgrid with a fault detection met
 ## Author
 
 **Bolleboina Karthikeya**
+
+    
+## Contributors
+
+This was a joint project by:
+
+- [Alavala Bhuvan](https://github.com/bhuvan198377)
+- [Bolleboina Karthikeya](https://github.com/Karthikeya12724)
+
+[Original Repository](https://github.com/Karthikeya12724/Fault-Detection-in-LVDC-microgrids)
